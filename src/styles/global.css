@@ -1,0 +1,149 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --obsidian: #060609;
+  --alabaster: #f4f4f6;
+  --indigo: #6366f1;
+  --indigo-soft: #818cf8;
+  --emerald: #10b981;
+  --emerald-soft: #34d399;
+  --panel: rgba(13, 13, 20, 0.55);
+  --hairline: rgba(244, 244, 246, 0.08);
+  --font-display: 'Syne', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    position: relative;
+    background-color: var(--obsidian);
+    color: var(--alabaster);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(99, 102, 241, 0.4) transparent;
+  }
+
+  body {
+    margin: 0;
+    position: relative;
+    overflow-x: hidden;
+    background-color: var(--obsidian);
+  }
+
+  ::selection {
+    background: rgba(99, 102, 241, 0.35);
+    color: var(--alabaster);
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, rgba(99, 102, 241, 0.6), rgba(16, 185, 129, 0.4));
+    border-radius: 999px;
+  }
+
+  /* Custom cursor replaces the native one on precise pointers only */
+  @media (pointer: fine) {
+    body,
+    a,
+    button,
+    [role='button'] {
+      cursor: none;
+    }
+  }
+}
+
+@layer components {
+  /* Glassmorphic card with a 1px gradient border */
+  .glass-card {
+    position: relative;
+    border-radius: 1.25rem;
+    background: var(--panel);
+    backdrop-filter: blur(16px) saturate(140%);
+    -webkit-backdrop-filter: blur(16px) saturate(140%);
+    isolation: isolate;
+  }
+
+  .glass-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1px;
+    background: linear-gradient(
+      140deg,
+      rgba(99, 102, 241, 0.55),
+      rgba(244, 244, 246, 0.06) 38%,
+      rgba(16, 185, 129, 0.4) 100%
+    );
+    -webkit-mask:
+      linear-gradient(#000 0 0) content-box,
+      linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  .hairline {
+    border-color: var(--hairline);
+  }
+
+  .text-gradient {
+    background: linear-gradient(120deg, var(--alabaster) 30%, var(--indigo-soft) 75%, var(--emerald-soft));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .pill {
+    @apply inline-flex items-center rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 font-mono text-[11px] tracking-wide text-alabaster/70;
+  }
+
+  .eyebrow {
+    @apply font-mono text-[11px] uppercase tracking-[0.32em] text-alabaster/45;
+  }
+}
+
+@layer utilities {
+  .animate-pulse-dot {
+    animation: pulse-dot 2.4s ease-in-out infinite;
+  }
+
+  .grain {
+    background-image: radial-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+    background-size: 3px 3px;
+  }
+}
+
+@keyframes pulse-dot {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.35;
+    transform: scale(0.7);
+  }
+}
+
+/* Lenis recommended base styles */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}

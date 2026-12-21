@@ -1,0 +1,65 @@
+MORVEN LOBO
+15morvenlobo@gmail.com | +91 9137847471 | Thane West, Mumbai 400601
+LinkedIn | GitHub | HackerRank
+
+EDUCATION
+Fr. Conceicao Rodrigues College of Engineering — Bandra West, Mumbai
+B.Tech, Computer Science and Engineering (Minor: Sustainability) | CGPA: 8.2/10 | 2024 - 2028
+
+SIES College of Arts, Science & Commerce — Sion, Mumbai
+HSC, PCM + Computer Science | 2022 - 2024
+
+St. John the Baptist High School and Jr. College — Thane West
+Secondary School Certificate (SSC) | 2022
+
+EXPERIENCE
+InAmigos Foundation — AI Prompt Engineering Intern
+Mumbai | November 2026 - Present
+- Contribute to basic development tasks, troubleshoot technical challenges, and support the resolution of website-related issues.
+- Explore web development technologies and AI-powered tools, identifying opportunities for practical implementation.
+- Assist in upgrading the foundation's website by enhancing its design, functionality, loading speed, and overall performance.
+
+ACM Student Chapter, CRCE — Public Relations Head
+Bandra West, Mumbai | Jul 2025 - Present
+- Drove public relations for 3 technical events and hackathons, leading a creative team and running targeted social media campaigns that grew student participation.
+- Secured corporate sponsorships by managing relationships with external partners and aligning sponsor deliverables with event teams.
+
+SKILLS
+Languages: C, Java, Python, JavaScript, TypeScript, SQL
+Frameworks & Libraries: React, Node.js, Express.js, FastAPI, Django, Tailwind CSS, PyTorch, LangGraph
+Databases: PostgreSQL, Supabase, Firebase
+Tools & Platforms: Git, GitHub, VS Code, Google AI Studio
+Concepts: REST APIs, Server-Sent Events (SSE), LLM integration, agentic workflows
+
+PROJECTS
+Deepfake & Misinformation Verification Engine | GitHub
+Python, FastAPI, LangGraph, PyTorch, React, TypeScript, PostgreSQL
+- Engineered a full-stack verification platform that pairs a ViT-S/384 Vision Transformer deepfake detector (10-frame video and image scoring) with a LangGraph fact-checking agent, returning citation-backed verdicts from parallel web searches.
+- Streamed live agent execution logs to a React/TypeScript UI over Server-Sent Events (SSE), persisted run histories in PostgreSQL, and implemented automated LLM fallback with graceful service degradation.
+
+Freelance Marketplace Platform | GitHub
+React, Django, FastAPI, PostgreSQL, Figma
+- Designed and built a two-sided marketplace connecting student freelancers with real-world businesses, taking the product from Figma wireframes to a working React interface.
+- Implemented end-to-end operational workflows — payment processing, calendar synchronisation and automated appointment scheduling — as REST APIs on a Django/FastAPI backend.
+
+AcadValidator | GitHub
+HTML, CSS, JavaScript, Python
+- Built an AI-driven analytics platform that mines historical data from higher-education institutions to support UGC and AICTE approval decisions, predicting institutional performance and flagging data-sufficiency gaps.
+- Visualised predictions and data-completeness checks in a government-style dashboard for decision-makers.
+
+Meditrack — Full-Stack Health Platform
+React, Django, FastAPI, PostgreSQL
+- Built a responsive health-tracking platform for vitals logging, appointment scheduling and prescription management.
+- Designed the PostgreSQL schema and FastAPI backend serving a dynamic React dashboard.
+
+CERTIFICATIONS
+- Data Structures and Algorithms Design — NPTEL (IIT Kanpur), Jul 2025
+- Data Analytics with Python — NPTEL
+- Database Management Systems — NPTEL
+- Social Emotional Education: Knowledge to Practice (SEEK) — UNESCO MGIEP
+
+EXTRA CURRICULAR & VOLUNTEERING
+JYF — Head of Events Department
+Thane West | Jun 2024 - Oct 2024
+- Led a 35-member volunteer team over 3 months to plan and execute a charity event at St. John the Baptist Church, Thane.
+- Owned end-to-end event planning — scheduling, volunteer allocation and on-ground execution — keeping delivery on time.
